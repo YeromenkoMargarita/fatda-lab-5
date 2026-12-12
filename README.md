@@ -1,1 +1,1 @@
-# fatda-lab-5
+Yeromenko Marharyta | Group: KM-42
